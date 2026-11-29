@@ -9,7 +9,6 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="AGPL v3" src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg" /></a>
-  <a href="https://github.com/sjd-labs/savspot/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sjd-labs/savspot/actions/workflows/ci.yml/badge.svg" /></a>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-blue.svg" />
   <img alt="Node" src="https://img.shields.io/badge/Node-22-green.svg" />
 </p>
