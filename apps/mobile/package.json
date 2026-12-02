@@ -20,7 +20,7 @@
     "@tanstack/react-query": "^5.0.0",
     "axios": "^1.7.0",
     "expo": "~52.0.0",
-    "expo-asset": "~11.0.5",
+    "expo-asset": "~58.0.21",
     "expo-constants": "~17.0.0",
     "expo-device": "~7.0.0",
     "expo-linking": "~7.0.0",
