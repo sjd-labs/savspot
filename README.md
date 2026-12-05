@@ -3,7 +3,7 @@
   <p align="center">
     Open-source booking platform for service businesses
     <br />
-    <a href="https://savspot.co/book/demo-barbershop">Live Demo</a> &middot; <a href="docs/self-hosting.md">Self-Host</a> &middot; <a href="https://github.com/sjd-labs/savspot/issues">Issues</a>
+    <a href="docs/self-hosting.md">Self-Host</a> &middot; <a href="https://github.com/sjd-labs/savspot/issues">Issues</a>
   </p>
 </p>
 
@@ -17,15 +17,14 @@
 
 ## About this project
 
-**SavSpot is a production-grade multi-tenant booking platform whose code, architecture decisions, legal pages, and deploy infrastructure were produced via Claude under scoped product direction.** It is deployed live at [savspot.co](https://savspot.co) with a working demo, but managed signups are deliberately closed &mdash; the goal is to demonstrate what disciplined AI-collaborative engineering can ship when paired with strong product and operational judgment, not to operate a hosted business.
+**SavSpot is a production-grade multi-tenant booking platform whose code, architecture decisions, legal pages, and deploy infrastructure were produced via Claude under scoped product direction.** It used to run at savspot.co with a public demo. That deployment has been taken down, and SavSpot is no longer live anywhere. The goal was to demonstrate what disciplined AI-collaborative engineering can ship when paired with strong product and operational judgment, not to operate a hosted business.
 
 See [`docs/process.md`](docs/process.md) for the collaboration patterns that worked, the experiments that didn't, and the heuristics that survived.
 
 ### Project status
 
-- ✅ **Live demo** at [savspot.co/book/demo-barbershop](https://savspot.co/book/demo-barbershop) &mdash; full booking flow, no signup required
+- ❌ **Not live** &mdash; the hosted site and demo at savspot.co are offline; there is no hosted version
 - ✅ **Open source** under AGPL-3.0; self-host with the [setup guide](docs/self-hosting.md)
-- ❌ **Managed signups closed** &mdash; new accounts at `savspot.co` are not being accepted
 - ⚠️ **Best-effort maintenance** &mdash; issues and PRs welcome, attention is not guaranteed
 
 If you want to run SavSpot for your business, [self-host it](docs/self-hosting.md). The full source is here and runs on a small VPS.
@@ -409,4 +408,4 @@ The Enterprise Edition (`packages/ee/`) is licensed under a separate [commercial
 
 ---
 
-Built by [SJD Labs, LLC](https://savspot.co)
+Built by [SJD Labs, LLC](https://sjdlabs.com)
