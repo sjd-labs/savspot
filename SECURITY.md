@@ -6,7 +6,7 @@ If you discover a security vulnerability in SavSpot, please report it responsibl
 
 **Do NOT open a public GitHub issue for security vulnerabilities.**
 
-Instead, email: **security@savspot.co**
+Instead, report it privately through a [GitHub security advisory](https://github.com/sjd-labs/savspot/security/advisories/new).
 
 Please include:
 
@@ -23,7 +23,7 @@ Please include:
 
 ## Scope
 
-This policy applies to the SavSpot codebase and the managed instance at savspot.co.
+This policy applies to the SavSpot codebase. The hosted instance at savspot.co has been shut down.
 
 ### In Scope
 
